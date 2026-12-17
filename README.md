@@ -11,7 +11,7 @@ Each bank has a small adapter that calls its own open-data service (ECB SDMX CSV
 ## Quick start (Python)
 
 ```bash
-pip install apify-client
+pip install "apify-client>=3"
 ```
 
 ```python
@@ -27,7 +27,7 @@ run = client.actor("rel8ble/central-bank-exchange-rates").call(run_input={
     "endDate": "2026-09-24",
 })
 
-for r in client.dataset(run["defaultDatasetId"]).iterate_items():
+for r in client.dataset(run.default_dataset_id).iterate_items():
     print(r["date"], r["pair"], r["rate"], r["calculation"])
 ```
 

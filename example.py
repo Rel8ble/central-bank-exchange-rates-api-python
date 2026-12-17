@@ -36,7 +36,7 @@ run = client.actor(ACTOR).call(run_input={
 
 # ECB rows read "1 EUR = rate quote", keyed by (date, quote).
 rates = {(r["date"], r["quote"]): r["rate"]
-         for r in client.dataset(run["defaultDatasetId"]).iterate_items()}
+         for r in client.dataset(run.default_dataset_id).iterate_items()}
 
 
 def ecb_rate(day: str, currency: str):
@@ -68,5 +68,5 @@ run = client.actor(ACTOR).call(run_input={
     "currencies": ["JPY"],
 })
 print("\nUSD/JPY, latest fixing per bank:")
-for r in client.dataset(run["defaultDatasetId"]).iterate_items():
+for r in client.dataset(run.default_dataset_id).iterate_items():
     print(f'  {r["source"]:<11} {r["date"]}  {r["rate"]:.2f}  ({r["calculation"]})')
