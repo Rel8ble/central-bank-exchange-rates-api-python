@@ -2,7 +2,7 @@
 
 A short tutorial for pulling **official central bank exchange rates** into Python, latest or historical, with the [Central Bank Exchange Rates](https://apify.com/rel8ble/central-bank-exchange-rates) actor on Apify. It reads the European Central Bank, National Bank of Poland, Czech National Bank, Bank of Canada and Norges Bank reference rates (150+ currencies, history back to 1999 for the ECB), lets you pick any base currency, and labels every row with the bank and how the number was calculated. Useful when accounting, invoicing or VAT rules ask for "the ECB rate" (or NBP/CNB) on a specific date.
 
-> Disclosure: I built this actor; it's a paid tool on Apify ($0.50 per 1,000 results). The code in this repo is MIT-licensed.
+> Disclosure: I built this actor; it's a paid tool on Apify ($0.15 per 1,000 results). The code in this repo is MIT-licensed.
 
 ## How it works
 
